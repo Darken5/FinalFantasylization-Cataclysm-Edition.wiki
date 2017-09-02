@@ -1,1 +1,0 @@
-[Eastern Kingdoms](https://github.com/Darken5/FinalFantasylization_4.0/wiki/Subzone-Listing-by-Zone#eastern-kingdoms)
