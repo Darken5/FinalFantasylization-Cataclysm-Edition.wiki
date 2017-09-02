@@ -1,9 +1,9 @@
 This page will list all finished Zones w/Subzones sorted by Continent then by Alphabet.
 
-#Eastern Kingdoms
+# Eastern Kingdoms
 
-##Abyssal Depths	
-###TOWNS:
+## Abyssal Depths	
+### TOWNS:
 -Alliance:
 Darkbreak Cove
 -Horde:
