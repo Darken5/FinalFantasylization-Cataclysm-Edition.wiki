@@ -4,11 +4,17 @@ This page will list all finished Zones w/Subzones sorted by Continent then by Al
 
 ### Abyssal Depths	
 **TOWNS:**
+
 *Alliance:*
+
 - Darkbreak Cove
+
 *Horde:*
+
 - Tenebrous Cavern
+
 **SUBZONES:**
+
 - Abandoned Reef
 - Abyssal Breach
 - The Abyssal Maw
