@@ -2,7 +2,7 @@ This page will list all finished Zones w/Subzones sorted by Continent then by Al
 
 # Eastern Kingdoms
 
-### Abyssal Depths	
+## Abyssal Depths
 **TOWNS:**
 
 *Alliance:*
